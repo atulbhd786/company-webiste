@@ -1,17 +1,15 @@
 import Home from "./pages/Home";
 import Contact from "./components/Contact";
 import { Routes, Route } from "react-router-dom";
-// import AdminLogin from "./components/AdminLogin";
+
 import WebsiteLayout from "./layouts/WebsiteLayout";
 import AdminLayout from "./layouts/AdminLayout";
 import AdminLogin from "./components/AdminLogin";
 import AdminTable from "./components/AdminTable";
 
 function App() {
-  
   return (
-    <>
-      <Routes>
+    <Routes>
 
       {/* WEBSITE ROUTES */}
       <Route element={<WebsiteLayout />}>
@@ -26,14 +24,6 @@ function App() {
       </Route>
 
     </Routes>
-      {/* <Header />
-      <Feedback />
-      <Home />
-      <Footer />
-       <AutoModal show={showModal} onClose={() => setShowModal(false)} />
-      <ChatBot />
-       <AdminLogin /> */}
-    </>
   );
 }
 
