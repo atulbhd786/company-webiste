@@ -1,13 +1,5 @@
-import React from "react";
-import Header from "./components/Header";
-import Footer from "./components/Footer";
 import Home from "./pages/Home";
-import Feedback from "./components/Feedback";
-import AutoModal from "./components/AutoModal";
-import { useEffect, useState } from "react";
-import ChatBot from "./components/ChatBot";
 import Contact from "./components/Contact";
-
 import { Routes, Route } from "react-router-dom";
 // import AdminLogin from "./components/AdminLogin";
 import WebsiteLayout from "./layouts/WebsiteLayout";
